@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontaktformulär</title>
+</head>
+<body>
+    <h1>Kontaktformulär</h1>
+
+    <form action="process.php" method="POST">
+        <label for="namn">Namn:</label>
+        <input type="text" id="namn" name="namn" required>
+
+        <br><br>
+
+        <label for="meddelande">Meddelande:</label>
+        <textarea id="meddelande" name="meddelande" required></textarea>
+
+        <br><br>
+
+        <button type="submit">Skicka</button>
+    </form>
+
+    <p><a href="login.php">Logga in</a></p>
+</body>
+</html>
